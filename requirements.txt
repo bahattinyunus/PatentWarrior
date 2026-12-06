@@ -1,2 +1,0 @@
-No specific dependencies required.
-Standard library used.
